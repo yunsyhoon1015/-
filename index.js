@@ -148,4 +148,4 @@ client.on('messageCreate', async message => {
     }
 });
 
-client.login(TOKEN);
+client.login("MTUxNzUxNzc1NDI3Njc3NDAzOA.GlmoJc.EYelLDh-B2GKRWLL-IyHPzQ3gALLBvDDdqEYbs");
